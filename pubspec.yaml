@@ -1,0 +1,35 @@
+name: ocorrencias_mapa
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: any
+  equatable: any
+  get_it: any
+  connectivity_plus: any
+  workmanager: any
+  drift: any
+  drift_flutter: any
+  flutter_map: any
+  flutter_map_marker_cluster: ^8.2.2
+  latlong2: any
+  path: any
+  path_provider: any
+  sqlite3_flutter_libs: any
+  uuid: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: any
+  drift_dev: any
+
+flutter:
+  uses-material-design: true
